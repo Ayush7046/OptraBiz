@@ -1,7 +1,7 @@
 
-  # Implement Logout and Currency Changes
+  # OptraBiz
 
-  This is a code bundle for Implement Logout and Currency Changes.
+  This is a code bundle for OptraBiz.
   ## Running the code
 
   Run `npm i` to install the dependencies.
