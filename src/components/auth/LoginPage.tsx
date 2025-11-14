@@ -47,7 +47,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToRegister, onNa
         </CardHeader>
         <CardContent>
           {/* Quick Login Buttons for Prototype */}
-          <div className="mb-6">
+          {/* <div className="mb-6">
             <div className="text-center mb-4">
               <h3 className="font-medium text-gray-900 mb-2">Quick Login for Prototype</h3>
               <p className="text-sm text-gray-600">Click any button to login directly</p>
@@ -104,7 +104,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToRegister, onNa
             <div className="relative flex justify-center text-xs uppercase">
               <span className="bg-white px-2 text-gray-500">Or login with credentials</span>
             </div>
-          </div>
+          </div> */}
 
           <form onSubmit={handleSubmit} className="space-y-4 mt-6">
             <div className="space-y-2">
